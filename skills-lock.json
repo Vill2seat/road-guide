@@ -1,0 +1,117 @@
+{
+  "version": 2,
+  "skills": {
+    "image-to-code": {
+      "source": "Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "sourceType": "github",
+      "skillPath": "skills/image-to-code/SKILL.md",
+      "computedHash": "95eb38f750f046fafe47f4c053f2a075ed07f2ae1925774a6f435c81f503fba8"
+    },
+    "maplibre-cartography": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-cartography/SKILL.md",
+      "computedHash": "403a0942529a01a2b1bde7ac163e3e558c086814bb6b454b8c74d44da6026374"
+    },
+    "maplibre-fonts-glyphs": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-fonts-glyphs/SKILL.md",
+      "computedHash": "ce230d9e0e1d3fe319eeb55aaf6fa015b93313c07722797b15bb5cd4f3c9d824"
+    },
+    "maplibre-mapbox-migration": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-mapbox-migration/SKILL.md",
+      "computedHash": "0c8ea228e2d920e0b041c9105a47deab34d6069ddab114af1b10ac26fe38d921"
+    },
+    "maplibre-native-gl-js-parity": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-native-gl-js-parity/SKILL.md",
+      "computedHash": "a00edb7b9b6d95529af64fe0fe911917f0f87efa0d09e0c7426a9d8eb124df59"
+    },
+    "maplibre-pmtiles-patterns": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-pmtiles-patterns/SKILL.md",
+      "computedHash": "678174edca9879b3d4fc0d4682147a214151412e1431d5e8757cf15d67f5415b"
+    },
+    "maplibre-skill-authoring": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-skill-authoring/SKILL.md",
+      "computedHash": "9fbfc6878051b93fffa668d9934f0e7478d0c8d9fefed7b01dd816ef97cc1eb1"
+    },
+    "maplibre-source-wiring": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-source-wiring/SKILL.md",
+      "computedHash": "413d40e1da76acc80951916409d28ac536ab55c9284539a72e1d630994621b37"
+    },
+    "maplibre-sprites-icons": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-sprites-icons/SKILL.md",
+      "computedHash": "398d4029043f39110118056b1a3e0f6bd2441de9762777a44a1569ce6c10631a"
+    },
+    "maplibre-terrain-rendering": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-terrain-rendering/SKILL.md",
+      "computedHash": "36410b8cde751c7655af246b041c68e3b4eec885143ca4888d6e009749f991d8"
+    },
+    "maplibre-tile-sources": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-tile-sources/SKILL.md",
+      "computedHash": "4081bc2b24d599e07917dbd1579cdbce2e1bb3afec4dd724a603753250c197d7"
+    },
+    "maplibre-v6-migration": {
+      "source": "maplibre/maplibre-agent-skills",
+      "commit": "d7388e32e9807f2edf40f0652d939b7d97a69240",
+      "sourceType": "github",
+      "skillPath": "skills/maplibre-v6-migration/SKILL.md",
+      "computedHash": "d82e44b726113da568e0042ac23f08341dd960a6a7285a7c263ac1bb68cc2243"
+    },
+    "mobile-app-development": {
+      "source": "rahul-3-real/skills",
+      "commit": "9700f6b3727569f303124b904626358912357d5b",
+      "sourceType": "github",
+      "skillPath": "skills/mobile-app-development/SKILL.md",
+      "computedHash": "8f810313caf201e5db33f5901de1edc17549c5da255c8e2413c61c779e98be8a"
+    },
+    "modern-jetpack-compose": {
+      "source": "anhvt52/jetpack-compose-skills",
+      "commit": "6d86fdc95d2b7ffcbd48d4c1c628a1c69f781648",
+      "sourceType": "github",
+      "skillPath": "modern-jetpack-compose/SKILL.md",
+      "computedHash": "f7d4d378dff23771af16ecdd6ffb307a14676acbd35bfcc1f52becf39bedc2ff"
+    },
+    "open-meteo": {
+      "source": "cmer81/open-meteo-mcp",
+      "commit": "44b57196af39d1ef99aafc619079fb9dcf161c0b",
+      "sourceType": "github",
+      "skillPath": "skills/open-meteo/SKILL.md",
+      "computedHash": "6a1a75ed62b32d828c8b08c089151d3a2a19e3ed3fda772390cba5c2d8344374"
+    },
+    "ui-ux-pro-max": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "11ca2b3bdd555649f278ee348c32a9302b24dcf1",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "computedHash": "e960cc1c18fed7c3a88e4c2129157e35939e5e039b44b1e8d6b333fafa7653bb"
+    }
+  }
+}

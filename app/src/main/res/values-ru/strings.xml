@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Road Guide</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_map">Трекер</string>
+    <string name="nav_timeline">Хронология</string>
+    <string name="nav_planner">Планировщик</string>
+    <string name="nav_history">История</string>
+    <string name="nav_places">Места</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_personalize">Настройте приложение.</string>
+    <string name="settings_tracking">Настройки отслеживания</string>
+    <string name="settings_privacy">Конфиденциальность и данные</string>
+    <string name="settings_environmental">Параметры окружающей среды</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_map">Настройки карты</string>
+    <string name="settings_units_language">Единицы измерения и язык</string>
+    <string name="settings_account">Учётная запись</string>
+    <string name="settings_about">О Road Guide</string>
+    <string name="settings_tracking_subtitle">Автоматическое отслеживание и разрешения</string>
+    <string name="settings_privacy_subtitle">Приватные зоны, экспорт и история</string>
+    <string name="settings_environmental_subtitle">Источники данных о качестве воздуха</string>
+    <string name="settings_notifications_subtitle">Выберите получаемые уведомления</string>
+    <string name="settings_map_subtitle">Слои, зелёные зоны и приватность</string>
+    <string name="settings_units_subtitle">Расстояние, температура и язык</string>
+    <string name="settings_account_subtitle">Локальный профиль и вход</string>
+    <string name="settings_about_subtitle">Версия, источники и информация</string>
+    <string name="settings_tracking_active">Отслеживание включено. Уведомление сообщает о работе приложения.</string>
+    <string name="settings_tracking_inactive">Отслеживание выключено. Включите его, когда будете готовы.</string>
+    <string name="settings_automatic_tracking">Автоматическое отслеживание</string>
+    <string name="settings_automatic_tracking_hint">Автоматически начинать мониторинг</string>
+    <string name="settings_tracking_interval">Интервал обновления местоположения</string>
+    <string name="settings_interval_10_seconds">10 секунд</string>
+    <string name="settings_interval_30_seconds">30 секунд</string>
+    <string name="settings_interval_1_minute">1 минута</string>
+    <string name="settings_interval_5_minutes">5 минут</string>
+    <string name="settings_location_permission">Геолокация · Фоновый доступ</string>
+    <string name="settings_notifications_permission">Активность · Уведомления</string>
+    <string name="settings_allowed">Разрешено</string>
+    <string name="settings_permission_missing">Разрешение не предоставлено</string>
+    <string name="settings_tracking_update_failed">Не удалось изменить отслеживание. Проверьте разрешения и повторите попытку.</string>
+    <string name="settings_save_failed">Не удалось сохранить настройку. Попробуйте ещё раз.</string>
+    <string name="settings_privacy_intro">История хранится на устройстве. Выберите места, которые нужно скрыть.</string>
+    <string name="settings_private_zones">Приватные зоны</string>
+    <string name="settings_private_zones_hint">Управление зонами, исключёнными из истории и расчётов экспозиции</string>
+    <string name="settings_local_storage">Локальное хранение</string>
+    <string name="settings_local_storage_hint">Данные отслеживания остаются на этом устройстве.</string>
+    <string name="settings_privacy_actions_unavailable">Экспорт и удаление данных пока недоступны.</string>
+    <string name="settings_environmental_notice">Оценки условий среды помогают сравнивать дни и маршруты, но не измеряют личную дозу воздействия.</string>
+    <string name="settings_data_sources">Источники данных</string>
+    <string name="settings_data_sources_hint">Данные о качестве воздуха и погоде поступают от настроенных поставщиков.</string>
+    <string name="settings_aqi_standard">Стандарт AQI</string>
+    <string name="settings_aqi_standard_value">Используется шкала доступного поставщика данных</string>
+    <string name="settings_notifications_hint">Road Guide использует уведомления Android для статуса отслеживания и предупреждений о данных. Настройте каналы уведомлений в Android.</string>
+    <string name="settings_map_layers">Слои карты</string>
+    <string name="settings_map_layers_hint">Зелёные зоны, основные дороги, экспозиция и приватные зоны</string>
+    <string name="settings_map_options_unavailable">Настройка слоёв карты пока недоступна.</string>
+    <string name="settings_units">Единицы расстояния</string>
+    <string name="settings_metric">Километры</string>
+    <string name="settings_imperial">Мили</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_system">Как на устройстве</string>
+    <string name="settings_local_profile">Локальный профиль</string>
+    <string name="settings_local_profile_hint">Управление локальным профилем Road Guide</string>
+    <string name="settings_account_optional">Вход необязателен. Синхронизация учётной записи в этой версии недоступна.</string>
+    <string name="settings_version">Версия 1.0.0</string>
+    <string name="settings_about_sources">Road Guide показывает расчётные условия окружающей среды на основе внешних данных. Это не медицинская рекомендация.</string>
+
+    <!-- Screen titles -->
+    <string name="screen_tracker">Трекер</string>
+    <string name="screen_timeline">Хронология</string>
+    <string name="screen_planner">Планировщик</string>
+    <string name="screen_history">История</string>
+    <string name="screen_places">Места</string>
+    <string name="screen_profile">Профиль</string>
+    <string name="map_initialization_failed">Карта недоступна (%1$s). Остальные функции приложения доступны.</string>
+
+    <!-- Common -->
+    <string name="common_retry">Повторить</string>
+    <string name="common_refresh">Обновить</string>
+    <string name="common_add">Добавить</string>
+    <string name="common_next">Далее</string>
+    <string name="common_back">Назад</string>
+    <string name="common_save">Сохранить</string>
+    <string name="common_cancel">Отмена</string>
+    <string name="common_view">Открыть</string>
+
+    <!-- Tracker screen -->
+    <string name="tracker_start">Старт</string>
+    <string name="tracker_pause">Пауза</string>
+    <string name="tracker_stop">Стоп</string>
+    <string name="tracker_resume">Возобновить</string>
+
+    <!-- Notification -->
+    <string name="notification_recording">Запись локации...</string>
+    <string name="notification_paused">Пауза записи</string>
+    <string name="notification_stopped">Запись остановлена</string>
+
+    <!-- Tracking status -->
+    <string name="tracking_status_on">ВКЛ</string>
+    <string name="tracking_status_off">ВЫКЛ</string>
+
+    <!-- Tracker screen -->
+    <string name="points">Точек</string>
+
+    <!-- AQI -->
+    <string name="aqi">AQI: </string>
+    <string name="air_quality_insufficient">Недостаточно данных о качестве воздуха</string>
+    <string name="exposure_unavailable">Недоступна</string>
+
+    <!-- Weather -->
+    <string name="weather">Погода</string>
+
+    <!-- Permission screen -->
+    <string name="permission_title">Разрешения для Road Guide</string>
+    <string name="permission_description">
+        Road Guide нуждается в доступе к вашему местоположению и уведомлениям,
+        чтобы автоматически отслеживать ваше воздействие на окружающую среду
+        в фоновом режиме, даже когда приложение свернуто.
+    </string>
+    <string name="permission_location_title">Местоположение</string>
+    <string name="permission_location_desc">
+        Для автоматической записи маршрутов и расчёта воздействия в реальном времени
+    </string>
+    <string name="permission_notification_title">Уведомления</string>
+    <string name="permission_notification_desc">
+        Для оповещений о превышении порога воздействия и фоновой работы трекера
+    </string>
+    <string name="permission_grant">Дать разрешения</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Добро пожаловать в Road Guide</string>
+    <string name="onboarding_welcome_desc">
+        Road Guide помогает отслеживать ваше воздействие на окружающую среду
+        в течение дня. Приложение записывает ваши маршруты, оценивает качество
+        воздуха и шума по местам пребывания и формирует дневные отчёты.
+    </string>
+    <string name="onboarding_info_title">Как это работает</string>
+    <string name="onboarding_info_auto_title">Автозапись маршрутов</string>
+    <string name="onboarding_info_auto_desc">
+        Приложение записывает ваши перемещения в фоне и рассчитывает воздействие на окружающую среду.
+    </string>
+    <string name="onboarding_info_notif_title">Уведомления</string>
+    <string name="onboarding_info_notif_desc">
+        Вы будете получать оповещения при превышении безопасного уровня воздействия.
+    </string>
+    <string name="onboarding_info_privacy_title">Конфиденциальность</string>
+    <string name="onboarding_info_privacy_desc">
+        Все данные хранятся локально на вашем устройстве. Ничего не отправляется в облако без вашего согласия.
+    </string>
+
+    <!-- Places screen -->
+    <string name="places_title">Места</string>
+    <string name="places_empty_title">Нет сохраненных мест</string>
+    <string name="places_empty_desc">
+        Добавьте часто посещаемые места, чтобы отслеживать время пребывания.
+    </string>
+    <string name="places_add_place">Добавить место</string>
+    <string name="places_radius">Радиус</string>
+    <string name="places_visits">Посещений</string>
+    <string name="places_time">Время</string>
+    <string name="places_private">Приватное место</string>
+
+    <!-- Daily Report screen -->
+    <string name="daily_report_title">Дневной отчёт</string>
+    <string name="daily_report_empty_title">Нет отчёта за этот день</string>
+    <string name="daily_report_empty_desc">
+        Завершите день трекинга, чтобы увидеть детальный отчёт.
+    </string>
+    <string name="daily_report_no_exposure_title">Недостаточно данных об экспозиции</string>
+    <string name="daily_report_no_exposure_desc">За этот день не записаны валидные сегменты экспозиции по качеству воздуха. Продолжайте трекинг, чтобы сформировать отчёт.</string>
+    <string name="daily_report_score_title">Оценка дня</string>
+    <string name="daily_report_stats_title">Статистика дня</string>
+    <string name="daily_report_recommendations_title">Рекомендации</string>
+    <string name="daily_report_recent_title">Недавние отчёты</string>
+    <string name="daily_report_refresh">Обновить</string>
+    <string name="daily_report_score_out_of">/ 100</string>
+    <string name="daily_report_data_quality">Качество данных</string>
+    <string name="daily_report_estimate_disclaimer">Расчётные условия, а не индивидуальная доза воздействия или медицинская рекомендация.</string>
+    <string name="daily_report_compare_routes">Сравнить маршруты</string>
+
+    <!-- Weather screen -->
+    <string name="weather_refresh">Обновить данные</string>
+
+    <!-- Network & data errors -->
+    <string name="error_no_network">Нет сети</string>
+    <string name="error_no_location">Местоположение недоступно</string>
+    <string name="error_no_data">Данные недоступны</string>
+    <string name="error_stale_data">Данные устарели</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+    <string name="no_network_title">Нет соединения</string>
+    <string name="no_network_message">Интернет недоступен</string>
+    <string name="no_data_title">Данные недоступны</string>
+    <string name="no_data_message">Данные об окружающей среде недоступны</string>
+    <string name="no_location_title">Местоположение недоступно</string>
+    <string name="no_location_message">Доступ к геолокации запрещен</string>
+    <string name="stale_title">Старые данные</string>
+    <string name="stale_message">Данные об окружающей среде устарели (старше 3 часов)</string>
+    <string name="aqi_insufficient">Недостаточно данных о качестве воздуха</string>
+    <string name="value_unavailable">Недоступно</string>
+
+    <!-- Environment details screen (was Weather screen) -->
+    <string name="environment_details_title">Детали окружающей среды</string>
+    <string name="environment_sample_location">Местоположение: %1$s</string>
+    <string name="environment_no_data">Данные об окружающей среде недоступны</string>
+    <string name="environment_load_failed">Не удалось загрузить данные об окружающей среде. Попробуйте ещё раз.</string>
+    <string name="air_quality_card_label">Качество воздуха</string>
+    <string name="weather_conditions_card_label">Погодные условия</string>
+    <string name="temperature_label">Температура</string>
+    <string name="feels_like_label">Ощущается как</string>
+    <string name="humidity_label">Влажность</string>
+    <string name="wind_label">Ветер</string>
+    <string name="cloud_cover_label">Облачность</string>
+    <string name="uv_index_label">УФ-индекс</string>
+    <string name="wind_speed_value_ms">%1$.1f м/с</string>
+    <string name="aqi_band_good">Хорошо</string>
+    <string name="aqi_band_moderate">Умеренно</string>
+    <string name="aqi_band_high">Высоко</string>
+    <string name="aqi_band_very_high">Очень высоко</string>
+    <string name="tracker_environment_details">Подробнее</string>
+
+    <!-- Planner screen -->
+    <string name="planner_build_route">Построить маршрут</string>
+    <string name="planner_description">Сравните время в пути и расчетную экспозицию загрязняющих веществ.</string>
+    <string name="planner_from">Откуда</string>
+    <string name="planner_to">Куда</string>
+    <string name="planner_current_location">Текущее положение</string>
+    <string name="planner_origin_example">Например: текущее положение, город или адрес</string>
+    <string name="planner_destination">Адрес назначения</string>
+    <string name="planner_route_building">Построение маршрута…</string>
+    <string name="planner_origin_required">Укажите начальную точку.</string>
+    <string name="planner_destination_required">Укажите пункт назначения.</string>
+    <string name="planner_location_unavailable">Текущее положение недоступно. Проверьте разрешение на геолокацию.</string>
+    <string name="planner_geocoder_unavailable">Поиск адресов недоступен на этом устройстве.</string>
+    <string name="planner_address_not_found">Не удалось найти указанный адрес.</string>
+    <string name="planner_invalid_coordinates">Введите координаты в формате широта, долгота в допустимом диапазоне.</string>
+    <string name="planner_routing_unavailable">Маршрут не найден. Проверьте адреса и подключение к сети.</string>
+    <string name="planner_route_failed">Не удалось построить маршрут. Попробуйте еще раз.</string>
+
+    <!-- History screen -->
+    <string name="history_empty_title">Нет истории</string>
+    <string name="history_reports_count">%1$d отчётов за период</string>
+    <string name="history_empty_description">Отчёты появятся здесь после завершения дней трекинга</string>
+
+    <!-- Profile screen -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_local_name">Локальный профиль</string>
+    <string name="profile_units">Единицы: %1$s</string>
+    <string name="profile_tracking">Трекинг</string>
+    <string name="profile_interval">Интервал: %1$d с</string>
+    <string name="profile_privacy_data">Приватность и данные</string>
+
+    <!-- Placeholders -->
+    <string name="placeholder_empty">Пустое состояние</string>
+
+    <!-- Place categories -->
+    <string name="place_category_home">Дом</string>
+    <string name="place_category_work">Работа</string>
+    <string name="place_category_school">Школа</string>
+    <string name="place_category_gym">Тренажерный зал</string>
+    <string name="place_category_park">Парк</string>
+    <string name="place_category_shop">Магазин</string>
+    <string name="place_category_restaurant">Ресторан</string>
+    <string name="place_category_transit">Транспорт</string>
+    <string name="place_category_other">Другое</string>
+    <string name="places_tab">Места</string>
+    <string name="places_search">Поиск сохранённых мест</string>
+    <string name="places_empty">Нет сохранённых мест</string>
+    <string name="places_empty_hint">Добавьте место, чтобы сохранить его в списке.</string>
+    <string name="places_no_search_results">Места не найдены</string>
+    <string name="places_search_hint">Попробуйте изменить запрос.</string>
+    <string name="places_invalid_form">Укажите название, корректные координаты и положительный радиус.</string>
+    <string name="place_add">Добавить место</string>
+    <string name="place_edit">Изменить</string>
+    <string name="place_delete">Удалить</string>
+    <string name="place_delete_title">Удалить место?</string>
+    <string name="place_delete_message">Удалить «%1$s» из сохранённых мест?</string>
+    <string name="place_name">Название</string>
+    <string name="place_address">Адрес (необязательно)</string>
+    <string name="place_latitude">Широта</string>
+    <string name="place_longitude">Долгота</string>
+    <string name="place_radius">Радиус в метрах</string>
+    <string name="place_category">Категория</string>
+    <string name="place_private_toggle">Скрывать место только в списках публичных мест</string>
+    <string name="place_save">Сохранить</string>
+    <string name="place_cancel">Отмена</string>
+    <string name="place_category_value">Категория: %1$s</string>
+    <string name="place_radius_value">Радиус: %1$.0f м</string>
+    <string name="place_coordinates_value">%1$.5f, %2$.5f</string>
+    <string name="privacy_zones_tab">Приватные зоны</string>
+    <string name="privacy_zone_add">Добавить зону</string>
+    <string name="privacy_zone_edit">Изменить приватную зону</string>
+    <string name="privacy_zone_name">Название зоны</string>
+    <string name="privacy_zone_active">Защита активна</string>
+    <string name="privacy_zone_exclude_history">Не сохранять местоположение в истории</string>
+    <string name="privacy_zone_exclude_exposure">Исключить из расчёта экспозиции</string>
+    <string name="privacy_zone_radius_value">Радиус: %1$.0f м</string>
+    <string name="privacy_zone_coordinates_value">%1$.5f, %2$.5f</string>
+    <string name="privacy_zone_policy_value">Исключать из истории: %1$s · из экспозиции: %2$s</string>
+    <string name="privacy_zone_empty">Нет приватных зон</string>
+    <string name="privacy_zone_empty_hint">Добавьте зону, чтобы управлять сохранением данных о местоположении и экспозиции.</string>
+    <string name="privacy_zone_delete_title">Удалить приватную зону?</string>
+    <string name="privacy_zone_delete_message">Удалить «%1$s»? Существующие отчёты будут пересчитаны.</string>
+    <string name="privacy_yes">Да</string>
+    <string name="privacy_no">Нет</string>
+
+    <!-- Permission flow -->
+    <string name="onboarding_title">Первоначальная настройка</string>
+    <string name="permission_denied_title">Необходимы разрешения</string>
+    <string name="permission_denied_message">Road Guide требуется доступ к местоположению и уведомлениям, чтобы записывать маршруты и предоставлять данные об окружающей среде. Предоставьте эти разрешения, чтобы продолжить.</string>
+    <string name="permission_retry">Повторить</string>
+    <string name="permission_skip">Пропустить</string>
+    <string name="daily_report_day_label">День: %1$s</string>
+    <string name="daily_report_confidence">Надёжность</string>
+    <string name="daily_report_coverage">Покрытие</string>
+    <string name="daily_report_distance">Расстояние</string>
+    <string name="daily_report_distance_km">%1$.1f км</string>
+    <string name="daily_report_travel_time">В пути</string>
+    <string name="daily_report_places">Места</string>
+    <string name="daily_report_walking">Пешком</string>
+    <string name="daily_report_transport">Транспорт</string>
+    <string name="daily_report_stationary">Остановка</string>
+    <string name="daily_report_recommendations_empty">Рекомендации появятся, когда будет достаточно данных.</string>
+    <string name="daily_report_score_value">Оценка: %1$d / 100</string>
+    <string name="daily_report_minutes">%1$d мин</string>
+    <string name="tracker_state_stopped">Трекинг выключен</string>
+    <string name="tracker_state_paused">Пауза</string>
+    <string name="tracker_state_recording">Идёт запись</string>
+    <string name="tracker_today_route">Маршрут за сегодня</string>
+    <string name="tracker_route_summary">%1$.1f км · %2$d мин</string>
+    <string name="tracker_route_points">Записано точек: %1$d</string>
+    <string name="tracker_environment_title">Последний образец окружающей среды</string>
+    <string name="tracker_environment_sample_time">Время образца: %1$s</string>
+    <string name="tracker_environment_stale">Данные устарели</string>
+    <string name="tracker_environment_no_location">Местоположение недоступно. Включите доступ к геолокации, чтобы видеть текущие условия.</string>
+    <string name="tracker_environment_no_data">Данные об окружающей среде недоступны</string>
+    <string name="tracker_report_summary">Оценка %1$d/100 · надёжность %2$d%% · покрытие %3$d%%</string>
+    <string name="tracker_report_unavailable">Дневной отчёт пока недоступен.</string>
+    <string name="tracker_open_timeline">Хронология</string>
+    <string name="tracker_open_report">Дневной отчёт</string>
+    <string name="tracker_overview_title">Обзор за сегодня</string>
+    <string name="tracker_points_label">Точки</string>
+    <string name="tracker_locate_me">Моё местоположение</string>
+    <string name="tracker_current_location">Текущее местоположение</string>
+    <string name="tracker_speed_value">%1$.1f м/с</string>
+    <string name="tracker_accuracy_value">Точность: %1$.0f м</string>
+    <string name="tracker_temperature_value">%1$.1f °C</string>
+    <string name="tracker_quick_actions">Быстрые действия</string>
+    <string name="tracker_metric_distance">Расстояние</string>
+    <string name="tracker_metric_duration">Длительность</string>
+    <string name="tracker_metric_activity">Активность</string>
+    <string name="tracker_humidity_value">%1$.0f%%</string>
+    <string name="tracker_wind_value">%1$.1f м/с</string>
+    <string name="tracker_refresh">Обновить</string>
+    <string name="tracker_aqi_label">AQI</string>
+    <string name="tracker_temperature_label">Температура</string>
+    <string name="tracker_humidity_label">Влажность</string>
+    <string name="tracker_wind_label">Ветер</string>
+    <string name="tracker_pull_to_reveal">Потяните, чтобы открыть</string>
+    <string name="tracker_search_map">Поиск на карте</string>
+    <string name="map_zoom_in">Приблизить</string>
+    <string name="map_zoom_out">Отдалить</string>
+    <string name="tracker_cloud_label">Облачность</string>
+    <string name="tracker_fog_label">Туман / PM2.5</string>
+    <string name="tracker_percent_value">%1$.0f%%</string>
+    <string name="tracker_pm25_value">%1$.1f мкг/м³</string>
+    <string name="timeline_title">Хронология дня</string>
+    <string name="timeline_empty_title">Нет записанной активности</string>
+    <string name="timeline_empty_description">Начните трекинг, чтобы увидеть хронологию маршрутов, активностей и остановок.</string>
+    <string name="timeline_previous_day">Предыдущий день</string>
+    <string name="timeline_today">Сегодня</string>
+    <string name="timeline_next_day">Следующий день</string>
+    <string name="timeline_summary">Маршрутов: %1$d · событий: %2$d</string>
+    <string name="timeline_open_report">Открыть дневной отчёт</string>
+    <string name="timeline_exposure_label">Расчётная экспозиция</string>
+    <string name="timeline_no_events">Детали активности появятся после обработки маршрута.</string>
+    <string name="timeline_event_long_stop">Длительная остановка</string>
+    <string name="timeline_event_stop">Остановка</string>
+    <string name="timeline_event_walking">Пешком</string>
+    <string name="timeline_event_running">Бег</string>
+    <string name="timeline_event_cycling">Велосипед</string>
+    <string name="timeline_event_public_transport">Общественный транспорт</string>
+    <string name="timeline_event_vehicle">Транспорт</string>
+    <string name="timeline_event_activity">Активность</string>
+    <string name="timeline_duration_minutes">%1$d мин</string>
+    <string name="timeline_distance_meters">%1$d м</string>
+    <string name="planner_title">Экомаршруты</string>
+    <string name="planner_travel_mode">Способ передвижения</string>
+    <string name="planner_mode_driving">Автомобиль</string>
+    <string name="planner_mode_walking">Пешком</string>
+    <string name="planner_mode_cycling">Велосипед</string>
+    <string name="planner_available_routes">Доступные маршруты</string>
+    <string name="planner_fastest_route">Самый быстрый</string>
+    <string name="planner_lowest_exposure_route">Минимальная экспозиция</string>
+    <string name="planner_balanced_route">Сбалансированный</string>
+    <string name="planner_route_data_summary">Покрытие AQ %1$d%% · надёжность %2$d%%</string>
+    <string name="planner_exposure_label">Экспозиция</string>
+    <string name="planner_route_built">Маршрут построен (%1$d точек)</string>
+    <string name="planner_distance">Расстояние</string>
+    <string name="planner_distance_km">~%1$.1f км</string>
+    <string name="planner_exposure_estimate">Расчётное воздействие окружающей среды</string>
+    <string name="planner_exposure_low">Низкое</string>
+    <string name="planner_exposure_moderate">Умеренное</string>
+    <string name="planner_exposure_high">Повышенное</string>
+    <string name="planner_insufficient_data_warning">Данных о качестве воздуха недостаточно, чтобы рекомендовать маршрут с минимальной экспозицией. Также сравните время и расстояние.</string>
+    <string name="planner_empty_hint">Введите начало и пункт назначения, выберите способ передвижения и постройте маршрут.</string>
+</resources>

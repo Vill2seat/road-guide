@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Road Guide</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_map">Tracker</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_history">History</string>
+    <string name="nav_places">Places</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_personalize">Make it yours.</string>
+    <string name="settings_tracking">Tracking Settings</string>
+    <string name="settings_privacy">Privacy &amp; Data</string>
+    <string name="settings_environmental">Environmental Preferences</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_map">Map Settings</string>
+    <string name="settings_units_language">Units &amp; Language</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_about">About Road Guide</string>
+    <string name="settings_tracking_subtitle">Automatic tracking &amp; permissions</string>
+    <string name="settings_privacy_subtitle">Private zones, exports &amp; history</string>
+    <string name="settings_environmental_subtitle">Air quality sources &amp; estimates</string>
+    <string name="settings_notifications_subtitle">Choose the updates you receive</string>
+    <string name="settings_map_subtitle">Layers, green areas &amp; privacy</string>
+    <string name="settings_units_subtitle">Kilometres, temperature &amp; language</string>
+    <string name="settings_account_subtitle">Local profile &amp; sign-in options</string>
+    <string name="settings_about_subtitle">Version, sources &amp; information</string>
+    <string name="settings_tracking_active">Tracking is active. The foreground notification keeps you informed.</string>
+    <string name="settings_tracking_inactive">Tracking is off. Start monitoring when you are ready.</string>
+    <string name="settings_automatic_tracking">Automatic Tracking</string>
+    <string name="settings_automatic_tracking_hint">Start monitoring automatically</string>
+    <string name="settings_tracking_interval">Location update interval</string>
+    <string name="settings_interval_10_seconds">10 seconds</string>
+    <string name="settings_interval_30_seconds">30 seconds</string>
+    <string name="settings_interval_1_minute">1 minute</string>
+    <string name="settings_interval_5_minutes">5 minutes</string>
+    <string name="settings_location_permission">Location · Background</string>
+    <string name="settings_notifications_permission">Activity · Notifications</string>
+    <string name="settings_allowed">Allowed</string>
+    <string name="settings_permission_missing">Permission not granted</string>
+    <string name="settings_tracking_update_failed">Could not update tracking. Check permissions and try again.</string>
+    <string name="settings_save_failed">Could not save this setting. Please try again.</string>
+    <string name="settings_privacy_intro">Your timeline is stored locally. Choose which places are kept private.</string>
+    <string name="settings_private_zones">Private Zones</string>
+    <string name="settings_private_zones_hint">Manage areas excluded from history and exposure calculations</string>
+    <string name="settings_local_storage">Local storage</string>
+    <string name="settings_local_storage_hint">Your tracking data stays on this device.</string>
+    <string name="settings_privacy_actions_unavailable">Export and deletion controls are not available in this version.</string>
+    <string name="settings_environmental_notice">Environmental values are estimates for comparing days and routes, not personal dose measurements.</string>
+    <string name="settings_data_sources">Data Sources</string>
+    <string name="settings_data_sources_hint">Air-quality and weather data are retrieved from configured providers.</string>
+    <string name="settings_aqi_standard">AQI Standard</string>
+    <string name="settings_aqi_standard_value">Use the AQI scale from the available provider</string>
+    <string name="settings_notifications_hint">Road Guide uses Android notifications for tracking status and data warnings. Configure notification channels in Android settings.</string>
+    <string name="settings_map_layers">Map layers</string>
+    <string name="settings_map_layers_hint">Green areas, major roads, exposure and privacy zones</string>
+    <string name="settings_map_options_unavailable">Map layer preferences are not available yet.</string>
+    <string name="settings_units">Distance units</string>
+    <string name="settings_metric">Kilometres</string>
+    <string name="settings_imperial">Miles</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">Follows device language</string>
+    <string name="settings_local_profile">Local profile</string>
+    <string name="settings_local_profile_hint">Manage your local Road Guide profile</string>
+    <string name="settings_account_optional">Sign-in is optional. Account sync is not available in this version.</string>
+    <string name="settings_version">Version 1.0.0</string>
+    <string name="settings_about_sources">Road Guide provides estimated environmental conditions from external data sources. Estimates are not medical advice.</string>
+
+    <!-- Screen titles -->
+    <string name="screen_tracker">Tracker</string>
+    <string name="screen_timeline">Timeline</string>
+    <string name="screen_planner">Planner</string>
+    <string name="screen_history">History</string>
+    <string name="screen_places">Places</string>
+    <string name="screen_profile">Profile</string>
+    <string name="map_initialization_failed">Map unavailable (%1$s). Other app features remain available.</string>
+
+    <!-- Common -->
+    <string name="common_retry">Retry</string>
+    <string name="common_refresh">Refresh</string>
+    <string name="common_add">Add</string>
+    <string name="common_next">Next</string>
+    <string name="common_back">Back</string>
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_view">View</string>
+
+    <!-- Tracker screen -->
+    <string name="tracker_start">Start</string>
+    <string name="tracker_pause">Pause</string>
+    <string name="tracker_stop">Stop</string>
+    <string name="tracker_resume">Resume</string>
+
+    <!-- Notification -->
+    <string name="notification_recording">Recording location...</string>
+    <string name="notification_paused">Recording paused</string>
+    <string name="notification_stopped">Recording stopped</string>
+
+    <!-- Tracking status -->
+    <string name="tracking_status_on">ON</string>
+    <string name="tracking_status_off">OFF</string>
+
+    <!-- Tracker screen -->
+    <string name="points">Points</string>
+
+    <!-- AQI -->
+    <string name="aqi">AQI: </string>
+    <string name="air_quality_insufficient">Insufficient air-quality data</string>
+    <string name="exposure_unavailable">Unavailable</string>
+
+    <!-- Weather -->
+    <string name="weather">Weather</string>
+
+    <!-- Permission screen -->
+    <string name="permission_title">Permissions for Road Guide</string>
+    <string name="permission_description">
+        Road Guide needs access to your location and notifications
+        to automatically track your environmental exposure
+        in the background, even when the app is closed.
+    </string>
+    <string name="permission_location_title">Location</string>
+    <string name="permission_location_desc">
+        For automatic route recording and real-time exposure calculation
+    </string>
+    <string name="permission_notification_title">Notifications</string>
+    <string name="permission_notification_desc">
+        For exposure threshold alerts and background tracker operation
+    </string>
+    <string name="permission_grant">Grant permissions</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to Road Guide</string>
+    <string name="onboarding_welcome_desc">
+        Road Guide helps you track your environmental exposure throughout the day.
+        The app records your routes, evaluates air quality and noise at places you visit,
+        and generates daily reports.
+    </string>
+    <string name="onboarding_info_title">How it works</string>
+    <string name="onboarding_info_auto_title">Automatic route recording</string>
+    <string name="onboarding_info_auto_desc">
+        The app records your movements in the background and calculates environmental exposure.
+    </string>
+    <string name="onboarding_info_notif_title">Notifications</string>
+    <string name="onboarding_info_notif_desc">
+        You will receive alerts when safe exposure levels are exceeded.
+    </string>
+    <string name="onboarding_info_privacy_title">Privacy</string>
+    <string name="onboarding_info_privacy_desc">
+        All data is stored locally on your device. Nothing is sent to the cloud without your consent.
+    </string>
+
+    <!-- Places screen -->
+    <string name="places_title">Places</string>
+    <string name="places_empty_title">No saved places</string>
+    <string name="places_empty_desc">
+        Add frequently visited places to track time spent there.
+    </string>
+    <string name="places_add_place">Add place</string>
+    <string name="places_radius">Radius</string>
+    <string name="places_visits">Visits</string>
+    <string name="places_time">Time</string>
+    <string name="places_private">Private place</string>
+
+    <!-- Daily Report screen -->
+    <string name="daily_report_title">Daily Report</string>
+    <string name="daily_report_empty_title">No report for this day</string>
+    <string name="daily_report_empty_desc">
+        Complete a day of tracking to see the detailed report.
+    </string>
+    <string name="daily_report_no_exposure_title">Insufficient exposure data</string>
+    <string name="daily_report_no_exposure_desc">Valid air-quality exposure segments were not recorded for this day. Keep tracking to build a report.</string>
+    <string name="daily_report_score_title">Day score</string>
+    <string name="daily_report_stats_title">Daily statistics</string>
+    <string name="daily_report_recommendations_title">Recommendations</string>
+    <string name="daily_report_recent_title">Recent reports</string>
+    <string name="daily_report_refresh">Refresh</string>
+    <string name="daily_report_score_out_of">/ 100</string>
+    <string name="daily_report_data_quality">Data quality</string>
+    <string name="daily_report_estimate_disclaimer">Estimated conditions, not a personal dose or medical advice.</string>
+    <string name="daily_report_compare_routes">Compare routes</string>
+
+    <!-- Weather screen -->
+    <string name="weather_refresh">Refresh data</string>
+
+    <!-- Network & data errors -->
+    <string name="error_no_network">No network available</string>
+    <string name="error_no_location">No location available</string>
+    <string name="error_no_data">No data available</string>
+    <string name="error_stale_data">Data is stale</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="no_network_title">No network</string>
+    <string name="no_network_message">No internet connection</string>
+    <string name="no_data_title">No data</string>
+    <string name="no_data_message">No environmental data available</string>
+    <string name="no_location_title">Location unavailable</string>
+    <string name="no_location_message">Location permission not granted</string>
+    <string name="stale_title">Stale data</string>
+    <string name="stale_message">Environmental data is stale (older than 3 hours)</string>
+    <string name="aqi_insufficient">Insufficient air-quality data</string>
+    <string name="value_unavailable">—</string>
+
+    <!-- Environment details screen (was Weather screen) -->
+    <string name="environment_details_title">Environment details</string>
+    <string name="environment_sample_location">Location: %1$s</string>
+    <string name="environment_no_data">No environmental data available</string>
+    <string name="environment_load_failed">Could not load environmental data. Please try again.</string>
+    <string name="air_quality_card_label">Air quality</string>
+    <string name="weather_conditions_card_label">Weather conditions</string>
+    <string name="temperature_label">Temperature</string>
+    <string name="feels_like_label">Feels like</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="cloud_cover_label">Cloud cover</string>
+    <string name="uv_index_label">UV index</string>
+    <string name="wind_speed_value_ms">%1$.1f m/s</string>
+    <string name="aqi_band_good">Good</string>
+    <string name="aqi_band_moderate">Moderate</string>
+    <string name="aqi_band_high">High</string>
+    <string name="aqi_band_very_high">Very high</string>
+    <string name="tracker_environment_details">Details</string>
+
+    <!-- Planner screen -->
+    <string name="planner_build_route">Build route</string>
+    <string name="planner_description">Compare routes by travel time and estimated environmental exposure.</string>
+    <string name="planner_from">From</string>
+    <string name="planner_to">To</string>
+    <string name="planner_current_location">Current location</string>
+    <string name="planner_origin_example">For example: current location, city or address</string>
+    <string name="planner_destination">Destination address</string>
+    <string name="planner_route_building">Building route…</string>
+    <string name="planner_origin_required">Enter a starting point.</string>
+    <string name="planner_destination_required">Enter a destination.</string>
+    <string name="planner_location_unavailable">Current location is unavailable. Check location permission and try again.</string>
+    <string name="planner_geocoder_unavailable">Address lookup is unavailable on this device.</string>
+    <string name="planner_address_not_found">The address could not be found.</string>
+    <string name="planner_invalid_coordinates">Coordinates must be latitude, longitude within valid ranges.</string>
+    <string name="planner_routing_unavailable">No routed result is available. Check the addresses and network connection.</string>
+    <string name="planner_route_failed">Could not build the route. Please try again.</string>
+
+    <!-- History screen -->
+    <string name="history_empty_title">No history</string>
+    <string name="history_reports_count">%1$d reports for the period</string>
+    <string name="history_empty_description">Reports will appear here after tracking days</string>
+
+    <!-- Profile screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_local_name">Local Profile</string>
+    <string name="profile_units">Units: %1$s</string>
+    <string name="profile_tracking">Tracking</string>
+    <string name="profile_interval">Interval: %1$d s</string>
+    <string name="profile_privacy_data">Privacy &amp; Data</string>
+
+    <!-- Placeholders -->
+    <string name="placeholder_empty">Empty state</string>
+
+    <!-- Place categories -->
+    <string name="place_category_home">Home</string>
+    <string name="place_category_work">Work</string>
+    <string name="place_category_school">School</string>
+    <string name="place_category_gym">Gym</string>
+    <string name="place_category_park">Park</string>
+    <string name="place_category_shop">Shop</string>
+    <string name="place_category_restaurant">Restaurant</string>
+    <string name="place_category_transit">Transit</string>
+    <string name="place_category_other">Other</string>
+    <string name="places_tab">Places</string>
+    <string name="places_search">Search saved places</string>
+    <string name="places_empty">No saved places</string>
+    <string name="places_empty_hint">Add a place to keep it in your list.</string>
+    <string name="places_no_search_results">No matching places</string>
+    <string name="places_search_hint">Try a different search.</string>
+    <string name="places_invalid_form">Enter a name, valid coordinates, and a positive radius.</string>
+    <string name="place_add">Add place</string>
+    <string name="place_edit">Edit</string>
+    <string name="place_delete">Delete</string>
+    <string name="place_delete_title">Delete place?</string>
+    <string name="place_delete_message">Delete “%1$s” from saved places?</string>
+    <string name="place_name">Name</string>
+    <string name="place_address">Address (optional)</string>
+    <string name="place_latitude">Latitude</string>
+    <string name="place_longitude">Longitude</string>
+    <string name="place_radius">Radius in meters</string>
+    <string name="place_category">Category</string>
+    <string name="place_private_toggle">Mark private in saved-place listings only</string>
+    <string name="place_save">Save</string>
+    <string name="place_cancel">Cancel</string>
+    <string name="place_category_value">Category: %1$s</string>
+    <string name="place_radius_value">Radius: %1$.0f m</string>
+    <string name="place_coordinates_value">%1$.5f, %2$.5f</string>
+    <string name="privacy_zones_tab">Privacy zones</string>
+    <string name="privacy_zone_add">Add zone</string>
+    <string name="privacy_zone_edit">Edit privacy zone</string>
+    <string name="privacy_zone_name">Zone name</string>
+    <string name="privacy_zone_active">Protection active</string>
+    <string name="privacy_zone_exclude_history">Exclude location from history</string>
+    <string name="privacy_zone_exclude_exposure">Exclude exposure calculations</string>
+    <string name="privacy_zone_radius_value">Radius: %1$.0f m</string>
+    <string name="privacy_zone_coordinates_value">%1$.5f, %2$.5f</string>
+    <string name="privacy_zone_policy_value">History excluded: %1$s · exposure excluded: %2$s</string>
+    <string name="privacy_zone_empty">No privacy zones</string>
+    <string name="privacy_zone_empty_hint">Add a zone to control which location and exposure data is retained there.</string>
+    <string name="privacy_zone_delete_title">Delete privacy zone?</string>
+    <string name="privacy_zone_delete_message">Delete “%1$s”? Existing reports will be recalculated.</string>
+    <string name="privacy_yes">Yes</string>
+    <string name="privacy_no">No</string>
+    <string name="onboarding_title">Onboarding</string>
+    <string name="permission_denied_title">Permissions Required</string>
+    <string name="permission_denied_message">Road Guide needs location and notification permissions to track your routes and provide environmental data. Please grant these permissions to continue.</string>
+    <string name="permission_retry">Retry</string>
+    <string name="permission_skip">Skip</string>
+    <string name="daily_report_day_label">Day: %1$s</string>
+    <string name="daily_report_confidence">Confidence</string>
+    <string name="daily_report_coverage">Coverage</string>
+    <string name="daily_report_distance">Distance</string>
+    <string name="daily_report_distance_km">%1$.1f km</string>
+    <string name="daily_report_travel_time">Travel time</string>
+    <string name="daily_report_places">Places</string>
+    <string name="daily_report_walking">Walking</string>
+    <string name="daily_report_transport">Transport</string>
+    <string name="daily_report_stationary">Stationary</string>
+    <string name="daily_report_recommendations_empty">Recommendations will appear when enough data is available.</string>
+    <string name="daily_report_score_value">Score: %1$d / 100</string>
+    <string name="daily_report_minutes">%1$d min</string>
+    <string name="tracker_state_stopped">Tracking off</string>
+    <string name="tracker_state_paused">Paused</string>
+    <string name="tracker_state_recording">Recording</string>
+    <string name="tracker_today_route">Today\'s route</string>
+    <string name="tracker_route_summary">%1$.1f km · %2$d min</string>
+    <string name="tracker_route_points">Recorded points: %1$d</string>
+    <string name="tracker_environment_title">Latest environmental sample</string>
+    <string name="tracker_environment_sample_time">Sample time: %1$s</string>
+    <string name="tracker_environment_stale">Data outdated</string>
+    <string name="tracker_environment_no_location">Location unavailable. Enable location access to see current conditions.</string>
+    <string name="tracker_environment_no_data">Environmental data unavailable</string>
+    <string name="tracker_report_summary">Score %1$d/100 · confidence %2$d%% · coverage %3$d%%</string>
+    <string name="tracker_report_unavailable">A daily report is not available yet.</string>
+    <string name="tracker_open_timeline">Timeline</string>
+    <string name="tracker_open_report">Daily report</string>
+    <string name="tracker_overview_title">Today’s overview</string>
+    <string name="tracker_points_label">Points</string>
+    <string name="tracker_locate_me">Locate me</string>
+    <string name="tracker_current_location">Current location</string>
+    <string name="tracker_speed_value">%1$.1f m/s</string>
+    <string name="tracker_accuracy_value">Accuracy: %1$.0f m</string>
+<string name="tracker_temperature_value">%1$.1f °C</string>
+    <string name="tracker_quick_actions">Quick Actions</string>
+    <string name="tracker_metric_distance">Distance</string>
+    <string name="tracker_metric_duration">Duration</string>
+    <string name="tracker_metric_activity">Activity</string>
+    <string name="tracker_humidity_value">%1$.0f%%</string>
+    <string name="tracker_wind_value">%1$.1f m/s</string>
+<string name="tracker_refresh">Refresh</string>
+    <string name="tracker_aqi_label">AQI</string>
+    <string name="tracker_temperature_label">Temperature</string>
+    <string name="tracker_humidity_label">Humidity</string>
+    <string name="tracker_wind_label">Wind</string>
+    <string name="tracker_pull_to_reveal">Pull to see details</string>
+    <string name="tracker_search_map">Search map</string>
+    <string name="map_zoom_in">Zoom in</string>
+    <string name="map_zoom_out">Zoom out</string>
+    <string name="tracker_cloud_label">Cloud cover</string>
+    <string name="tracker_fog_label">Fog / PM2.5</string>
+    <string name="tracker_percent_value">%1$.0f%%</string>
+    <string name="tracker_pm25_value">%1$.1f µg/m³</string>
+    <string name="timeline_title">Daily timeline</string>
+    <string name="timeline_empty_title">No recorded activity</string>
+    <string name="timeline_empty_description">Start tracking to build a chronological view of routes, activities, and stops.</string>
+    <string name="timeline_previous_day">Previous day</string>
+    <string name="timeline_today">Today</string>
+    <string name="timeline_next_day">Next day</string>
+    <string name="timeline_summary">%1$d routes · %2$d events</string>
+    <string name="timeline_open_report">Open daily report</string>
+    <string name="timeline_exposure_label">Estimated exposure</string>
+    <string name="timeline_no_events">Activity details will appear after the route is processed.</string>
+    <string name="timeline_event_long_stop">Long stop</string>
+    <string name="timeline_event_stop">Stop</string>
+    <string name="timeline_event_walking">Walking</string>
+    <string name="timeline_event_running">Running</string>
+    <string name="timeline_event_cycling">Cycling</string>
+    <string name="timeline_event_public_transport">Public transport</string>
+    <string name="timeline_event_vehicle">Vehicle</string>
+    <string name="timeline_event_activity">Activity</string>
+    <string name="timeline_duration_minutes">%1$d min</string>
+    <string name="timeline_distance_meters">%1$d m</string>
+    <string name="planner_title">Eco route planner</string>
+    <string name="planner_travel_mode">Travel mode</string>
+    <string name="planner_mode_driving">Driving</string>
+    <string name="planner_mode_walking">Walking</string>
+    <string name="planner_mode_cycling">Cycling</string>
+    <string name="planner_available_routes">Available routes</string>
+    <string name="planner_fastest_route">Fastest route</string>
+    <string name="planner_lowest_exposure_route">Lowest exposure</string>
+    <string name="planner_balanced_route">Balanced route</string>
+    <string name="planner_route_data_summary">AQ coverage %1$d%% · confidence %2$d%%</string>
+    <string name="planner_exposure_label">Exposure</string>
+    <string name="planner_route_built">Route built (%1$d points)</string>
+    <string name="planner_distance">Distance</string>
+    <string name="planner_distance_km">~%1$.1f km</string>
+    <string name="planner_exposure_estimate">Estimated environmental exposure</string>
+    <string name="planner_exposure_low">Lower</string>
+    <string name="planner_exposure_moderate">Moderate</string>
+    <string name="planner_exposure_high">Higher</string>
+    <string name="planner_insufficient_data_warning">Air-quality data are insufficient to recommend the lowest-exposure route. Compare route time and distance as well.</string>
+    <string name="planner_empty_hint">Enter an origin and destination, choose a travel mode, then build a route.</string>
+</resources>
